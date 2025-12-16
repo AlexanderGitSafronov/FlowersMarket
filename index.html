@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мильні квіти - Натуральні букети для особливих моментів</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="./images/logo.png" type="image/x-icon">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">🌸 МильніКвіти</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Головна</a></li>
+                    <li><a href="#gallery">Каталог</a></li>
+                    <li><a href="#videos">Відео</a></li>
+                    <li><a href="#about">Про нас</a></li>
+                    <li><a href="#reviews">Відгуки</a></li>
+                    <li><a href="#contact">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content fade-in">
+                <div class="hero-text">
+                    <h1>Мильні квіти ручної роботи</h1>
+                    <p>Створюємо неповторні букети, які зберігають свою красу назавжди. Екологічно чисто, ароматно та з любов'ю!</p>
+                    <a href="#contact" class="cta-button">Замовити букет</a>
+                </div>
+                <div class="hero-image">
+                    <img src="./images/1.jpeg" alt="Букет мыльных цветов" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title fade-in">Наші букети</h2>
+            <p class="section-subtitle fade-in">Кожен букет створюється з особливою увагою до деталей</p>
+            <div class="gallery-grid">
+                <div class="product-card fade-in" data-gallery-index="0">
+                    <div class="product-image" data-image="./images/g1.jpeg">
+                        <img src="./images/g1.jpeg" alt="Букет мыльных цветов">
+                        <div class="image-overlay">
+                            <div class="zoom-icon">🔍</div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Букет "Ніжність"</h3>
+                        <div class="product-price">450 ₴</div>
+                        <button class="buy-button">Купити</button>
+                    </div>
+                </div>
+                <div class="product-card fade-in" data-gallery-index="1">
+                    <div class="product-image" data-image="./images/g2.jpeg">
+                        <img src="./images/g2.jpeg" alt="Букет мыльных цветов">
+                        <div class="image-overlay">
+                            <div class="zoom-icon">🔍</div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Букет "Романтика"</h3>
+                        <div class="product-price">580 ₴</div>
+                        <button class="buy-button">Купити</button>
+                    </div>
+                </div>
+                <div class="product-card fade-in" data-gallery-index="2">
+                    <div class="product-image" data-image="./images/g4.jpeg">
+                        <img src="./images/g4.jpeg" alt="Букет мыльных цветов">
+                        <div class="image-overlay">
+                            <div class="zoom-icon">🔍</div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Букет "Елегантність"</h3>
+                        <div class="product-price">720 ₴</div>
+                        <button class="buy-button">Купити</button>
+                    </div>
+                </div>
+                <div class="product-card fade-in" data-gallery-index="3">
+                    <div class="product-image" data-image="./images/g6.jpeg">
+                        <img src="./images/g6.jpeg" alt="Букет мыльных цветов">
+                        <div class="image-overlay">
+                            <div class="zoom-icon">🔍</div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Букет "Весняний"</h3>
+                        <div class="product-price">390 ₴</div>
+                        <button class="buy-button">Купити</button>
+                    </div>
+                </div>
+                <div class="product-card fade-in" data-gallery-index="4">
+                    <div class="product-image" data-image="./images/g7.jpeg">
+                        <img src="./images/g7.jpeg" alt="Букет мыльных цветов">
+                        <div class="image-overlay">
+                            <div class="zoom-icon">🔍</div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Букет "Розкіш"</h3>
+                        <div class="product-price">890 ₴</div>
+                        <button class="buy-button">Купити</button>
+                    </div>
+                </div>
+                <div class="product-card fade-in" data-gallery-index="5">
+                    <div class="product-image" data-image="./images/g9.jpeg">
+                        <img src="./images/g9.jpeg" alt="Букет мыльных цветов">
+                        <div class="image-overlay">
+                            <div class="zoom-icon">🔍</div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Букет "Казка"</h3>
+                        <div class="product-price">650 ₴</div>
+                        <button class="buy-button">Купити</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lightbox Modal -->
+            <div class="lightbox" id="lightbox">
+                <div class="lightbox-content">
+                    <button class="lightbox-close" id="lightboxClose">&times;</button>
+                    <button class="lightbox-prev" id="lightboxPrev">‹</button>
+                    <button class="lightbox-next" id="lightboxNext">›</button>
+                    
+                    <div class="lightbox-image-container">
+                        <img src="" alt="" id="lightboxImage" />
+                    </div>
+                    
+                    <div class="lightbox-counter">
+                        <span id="lightboxCounter">1 / 6</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Slider -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title fade-in">Наші роботи</h2>
+            <p class="section-subtitle fade-in">Подивіться на букети, які ми створили для наших клієнтів</p>
+            
+            <div class="slider-container fade-in">
+                <div class="slider-wrapper">
+                    <div class="slider-track" id="sliderTrack">
+                        <div class="slide">
+                            <img src="./images/g1.jpeg" alt="Букет роз з мила">
+                            <!-- <div class="slide-overlay">
+                                <h3>Весільний букет</h3>
+                                <p>Ніжні рожеві троянди для особливого дня</p>
+                            </div> -->
+                        </div>
+                        <div class="slide">
+                            <img src="./images/g2.jpeg" alt="Букет з мільних квітів">
+                            <!-- <div class="slide-overlay">
+                                <h3>День народження</h3>
+                                <p>Яскравий мікс для святкування</p>
+                            </div> -->
+                        </div>
+                        <div class="slide">
+                            <img src="./images/g3.jpeg" alt="Мильні квіти в кошику">
+                            <!-- <div class="slide-overlay">
+                                <h3>Романтичний подарунок</h3>
+                                <p>Ніжна композиція в кошику</p>
+                            </div> -->
+                        </div>
+                        <div class="slide">
+                            <img src="./images/g4.jpeg" alt="Букет білих мільних квітів">
+                            <!-- <div class="slide-overlay">
+                                <h3>Елегантний стиль</h3>
+                                <p>Класичні білі квіти для офіційних подій</p>
+                            </div> -->
+                        </div>
+                        <div class="slide">
+                            <img src="./images/g5.jpeg" alt="Кольоровий букет з мила">
+                            <!-- <div class="slide-overlay">
+                                <h3>Дитяче свято</h3>
+                                <p>Кольоровий букет для маленької принцеси</p>
+                            </div> -->
+                        </div>
+                        <div class="slide">
+                            <img src="./images/g6.jpeg" alt="Мильні квіти лаванди">
+                            <!-- <div class="slide-overlay">
+                                <h3>Ароматерапія</h3>
+                                <p>Лавандовий букет для релаксації</p>
+                            </div> -->
+                        </div>
+                        <div class="slide">
+                            <img src="./images/g7.jpeg" alt="Мильні квіти лаванди">
+                            <!-- <div class="slide-overlay">
+                                <h3>Ароматерапія</h3>
+                                <p>Лавандовий букет для релаксації</p>
+                            </div> -->
+                        </div>
+                        <div class="slide">
+                            <img src="./images/g8.jpeg" alt="Мильні квіти лаванди">
+                            <!-- <div class="slide-overlay">
+                                <h3>Ароматерапія</h3>
+                                <p>Лавандовий букет для релаксації</p>
+                            </div> -->
+                        </div>
+                        <div class="slide">
+                            <img src="./images/g9.jpeg" alt="Мильні квіти лаванди">
+                            <!-- <div class="slide-overlay">
+                                <h3>Ароматерапія</h3>
+                                <p>Лавандовий букет для релаксації</p>
+                            </div> -->
+                        </div>
+                        <div class="slide">
+                            <img src="./images/g10.jpeg" alt="Мильні квіти лаванди">
+                            <!-- <div class="slide-overlay">
+                                <h3>Ароматерапія</h3>
+                                <p>Лавандовий букет для релаксації</p>
+                            </div> -->
+                        </div>
+                        <div class="slide">
+                            <img src="./images/g11.jpeg" alt="Мильні квіти лаванди">
+                            <!-- <div class="slide-overlay">
+                                <h3>Ароматерапія</h3>
+                                <p>Лавандовий букет для релаксації</p>
+                            </div> -->
+                        </div>
+                        <div class="slide">
+                            <img src="./images/g12.jpeg" alt="Мильні квіти лаванди">
+                            <!-- <div class="slide-overlay">
+                                <h3>Ароматерапія</h3>
+                                <p>Лавандовий букет для релаксації</p>
+                            </div> -->
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-controls">
+                    <button class="slider-btn slider-btn-prev" id="prevBtn">‹</button>
+                    <button class="slider-btn slider-btn-next" id="nextBtn">›</button>
+                </div>
+                
+                <div class="slider-dots" id="sliderDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Gallery -->
+    <section id="videos" class="videos">
+        <div class="container">
+            <h2 class="section-title fade-in">Відео наших робіт</h2>
+            <p class="section-subtitle fade-in">Подивіться, як створюються наші Мильні квіти</p>
+            
+            <div class="video-grid">
+                <div class="video-card fade-in" data-video="./video/video1.MP4">
+                    <div class="video-thumbnail">
+                        <img src="./images/v1.jpeg" alt="Відео створення букету">
+                        <div class="play-button">
+                            <div class="play-icon">▶</div>
+                        </div>
+                        <div class="video-overlay">
+                            <h3>Букет Ромашок</h3>
+                            <p>Показ букету</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="video-card fade-in" data-video="./video/video2.MP4">
+                    <div class="video-thumbnail">
+                        <img src="./images/v2.jpeg" alt="Відео майстер-класу">
+                        <div class="play-button">
+                            <div class="play-icon">▶</div>
+                        </div>
+                        <div class="video-overlay">
+                            <h3>Букет асорті</h3>
+                            <p>Показ букету</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- <div class="video-card fade-in" data-video="videos/packaging-process.mp4">
+                    <div class="video-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?w=400&h=300&fit=crop&crop=center" alt="Відео упаковки">
+                        <div class="play-button">
+                            <div class="play-icon">▶</div>
+                        </div>
+                        <div class="video-overlay">
+                            <h3>Упаковка та оформлення</h3>
+                            <p>Як ми готуємо букети до доставки</p>
+                        </div>
+                    </div>
+                </div> -->
+                
+                <!-- <div class="video-card fade-in" data-video="videos/aromatherapy-benefits.mp4">
+                    <div class="video-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1606041008023-472dfb5e530f?w=400&h=300&fit=crop&crop=center" alt="Відео про аромати">
+                        <div class="play-button">
+                            <div class="play-icon">▶</div>
+                        </div>
+                        <div class="video-overlay">
+                            <h3>Ароматерапія та користь</h3>
+                            <p>Переваги мільних квітів для здоров'я</p>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+
+            <!-- Video Modal -->
+            <div class="video-modal" id="videoModal">
+                <div class="video-modal-content">
+                    <button class="video-close" id="videoClose">&times;</button>
+                    <div class="video-container">
+                        <video id="modalVideo" controls preload="metadata" playsinline>
+                            <source src="" type="video/mp4" id="videoSourceMp4">
+                            <source src="" type="video/webm" id="videoSourceWebm">
+                            <source src="" type="video/ogg" id="videoSourceOgg">
+                            Ваш браузер не підтримує відео.
+                        </video>
+                    </div>
+                    <div class="video-info">
+                        <h3 id="videoTitle"></h3>
+                        <p id="videoDescription"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages -->
+    <section id="about" class="advantages">
+        <div class="container">
+            <h2 class="section-title fade-in">Чому обирають нас</h2>
+            <p class="section-subtitle fade-in">Наші переваги роблять кожен букет особливим</p>
+            <div class="advantages-grid">
+                <div class="advantage-card fade-in">
+                    <div class="advantage-icon">🌱</div>
+                    <h3 class="advantage-title">Екологічність</h3>
+                    <p class="advantage-text">Використовуємо тільки натуральні інгредієнти та безпечні матеріали для створення наших мільних квітів</p>
+                </div>
+                <div class="advantage-card fade-in">
+                    <div class="advantage-icon">⏰</div>
+                    <h3 class="advantage-title">Довговічність</h3>
+                    <p class="advantage-text">Наші букети зберігають свою красу місяцями, нагадуючи про особливі моменти знову і знову</p>
+                </div>
+                <div class="advantage-card fade-in">
+                    <div class="advantage-icon">🎁</div>
+                    <h3 class="advantage-title">Доставка</h3>
+                    <p class="advantage-text">Неповторний подарунок для будь-якої нагоди - день народження, річниця, весілля або просто щоб порадувати</p>
+                </div>
+                <div class="advantage-card fade-in">
+                    <div class="advantage-icon">✋</div>
+                    <h3 class="advantage-title">Ручна робота</h3>
+                    <p class="advantage-text">Кожна квітка створюється вручну з особливою увагою до деталей та з великою любов'ю</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2 class="section-title fade-in">Відгуки клієнтів</h2>
+            <p class="section-subtitle fade-in">Що кажуть наші покупці</p>
+            <div class="reviews-grid">
+                <div class="review-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Неймовірно красиві квіти! Замовляла букет на день народження подруги - вона була в захваті. Виглядають як живі, але зберігають красу набагато довше!"</p>
+                    <p class="review-author">— Олена К.</p>
+                </div>
+                <div class="review-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Чудовий подарунок для коханої! Аромат просто божественний, а якість на найвищому рівні. Обов'язково замовлятиму ще!"</p>
+                    <p class="review-author">— Андрій М.</p>
+                </div>
+                <div class="review-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Замовляла для весільного декору - гості не могли повірити, що це мило! Дуже швидка доставка та чудова упаковка. Рекомендую всім!"</p>
+                    <p class="review-author">— Марія Т.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="delivery" class="delivery-info">
+        <div class="container">
+            <h2 class="section-title fade-in">Доставка та умови</h2>
+            <p class="section-subtitle fade-in">Детальна інформація про доставку та наші послуги</p>
+            
+            <!-- Delivery Options -->
+            <div class="delivery-grid">
+                <div class="delivery-card fade-in">
+                    <div class="delivery-icon">🚚</div>
+                    <h3>Нова Пошта</h3>
+                    <p>Доставка по Україні перевізником Нова Пошта. Вартість доставки згідно з тарифами перевізника. <strong>Післяплатою відправляємо.</strong></p>
+                </div>
+
+                <div class="delivery-card fade-in">
+                    <div class="delivery-icon">🏤</div>
+                    <h3>Укрпошта</h3>
+                    <p>Доставка по Україні Укрпоштою. Вартість доставки згідно з тарифами перевізника. <strong>Післяплатою відправляємо.</strong></p>
+                </div>
+
+                <div class="delivery-card fade-in">
+                    <div class="delivery-icon">🚚</div>
+                    <h3>Адресна доставка</h3>
+                    <p>Адресна доставка по Україні перевізником Нова Пошта. Вартість доставки згідно з тарифами перевізника.</p>
+                </div>
+
+                <div class="delivery-card fade-in">
+                    <div class="delivery-icon">📍</div>
+                    <h3>Самовивіз</h3>
+                    <p>Самовивіз можливий тільки в <strong>смт Іванків</strong> (Вишгородського району)</p>
+                </div>
+
+                <div class="delivery-card fade-in">
+                    <div class="delivery-icon">🌍</div>
+                    <h3>Міжнародна доставка</h3>
+                    <p>Доставка в <strong>Польщу, Бельгію, Німеччину, Іспанію</strong> та інші країни здійснюється тільки Міжнародною Поштою, після <strong>100% передоплати</strong> за товар + вартість поштового відправлення</p>
+                </div>
+            </div>
+
+            <!-- Features Banner -->
+            <div class="features-banner fade-in">
+                <div class="banner-content">
+                    <h3>🌟 БУКЕТИ З МИЛА 💐 Квіти з мила Ручної роботи | ДОСТАВКА по світу 🌍</h3>
+                    <div class="features-list">
+                        <span class="feature-item">🌟 Не зав'януть <strong>5 років</strong></span>
+                        <span class="feature-item">🇺🇦 ФОП</span>
+                        <span class="feature-item">🌟 Неймовірний аромат</span>
+                        <span class="feature-item">🌟 Якість • Ціна</span>
+                        <span class="feature-item">🌟 Працюємо більше <strong>6 років</strong></span>
+                        <span class="feature-item">🌟 Не викликають алергії</span>
+                        <span class="feature-item">Доставка по 🇺🇦 та світу 🌍</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Info Cards -->
+            <div class="info-cards">
+                <div class="info-card fade-in">
+                    <div class="info-icon">⏰</div>
+                    <h4>Тривалість життя</h4>
+                    <p>Наші Мильні квіти не зав'януть протягом <strong>5 років</strong>, зберігаючи свою красу та аромат</p>
+                </div>
+
+                <div class="info-card fade-in">
+                    <div class="info-icon">🏆</div>
+                    <h4>Досвід роботи</h4>
+                    <p>Більше <strong>6 років</strong> створюємо неповторні букети з натуральних інгредієнтів</p>
+                </div>
+
+                <div class="info-card fade-in">
+                    <div class="info-icon">💯</div>
+                    <h4>Гарантія якості</h4>
+                    <p>Працюємо як <strong>ФОП</strong>, надаємо всі необхідні документи та гарантії</p>
+                </div>
+
+                <div class="info-card fade-in">
+                    <div class="info-icon">🌿</div>
+                    <h4>Безпечність</h4>
+                    <p>Наші квіти <strong>не викликають алергії</strong> та виготовлені з екологічних матеріалів</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="price-list" class="price-list">
+        <div class="container">
+            <h2 class="section-title fade-in">Прайс-лист</h2>
+            <p class="section-subtitle fade-in">Актуальні ціни на наші букети мільних квітів</p>
+            
+            <div class="price-categories">
+                <!-- Round Bouquets -->
+                <div class="price-category fade-in">
+                    <div class="category-header">
+                        <img src="./images/g6.jpeg" alt="Круглі букети" class="category-image">
+                        <div class="category-overlay">
+                            <h3>БУКЕТИ - КРУГЛА КОРОБКА</h3>
+                            <p>ДІАМЕТР D</p>
+                        </div>
+                    </div>
+                    <div class="price-list-items">
+                        <div class="price-item">
+                            <div class="item-description">
+                                <span class="item-size">D-12</span>
+                                <span class="item-details">(приблизно 7-15 бутонів)</span>
+                            </div>
+                            <div class="item-price">350-450 грн</div>
+                        </div>
+                        <div class="price-item">
+                            <div class="item-description">
+                                <span class="item-size">D-14</span>
+                                <span class="item-details">(приблизно 15-25 бутонів)</span>
+                            </div>
+                            <div class="item-price">450-750 грн</div>
+                        </div>
+                        <div class="price-item">
+                            <div class="item-description">
+                                <span class="item-size">D-16</span>
+                                <span class="item-details">(приблизно 27-41 бутонів)</span>
+                            </div>
+                            <div class="item-price">750-900 грн</div>
+                        </div>
+                        <div class="price-item">
+                            <div class="item-description">
+                                <span class="item-size">D-18</span>
+                                <span class="item-details">(приблизно 41-57 бутонів)</span>
+                            </div>
+                            <div class="item-price">950-1500 грн</div>
+                        </div>
+                        <div class="price-item">
+                            <div class="item-description">
+                                <span class="item-size">D-20</span>
+                                <span class="item-details">(приблизно 57-85 бутонів)</span>
+                            </div>
+                            <div class="item-price">1500-3000 грн</div>
+                        </div>
+                        <div class="price-item highlight">
+                            <div class="item-description">
+                                <span class="item-size">КОРОБКИ ГІГАНТ</span>
+                                <span class="item-details"></span>
+                            </div>
+                            <div class="item-price">3500-7000 грн</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Regular Bouquets -->
+                <div class="price-category fade-in">
+                    <div class="category-header">
+                        <img src="./images/g7.jpeg" alt="Букети" class="category-image">
+                        <div class="category-overlay">
+                            <h3>БУКЕТИ</h3>
+                        </div>
+                    </div>
+                    <div class="price-list-items">
+                        <div class="price-item">
+                            <div class="item-description">
+                                <span class="item-size">КОНВЕРТ</span>
+                                <span class="item-details">(приблизно 9-27 бутонів)</span>
+                            </div>
+                            <div class="item-price">350-750 грн</div>
+                        </div>
+                        <div class="price-item">
+                            <div class="item-description">
+                                <span class="item-size">ДЕРЕВ'ЯНА КОРОБКА</span>
+                                <span class="item-details">(приблизно 11-27 бутонів)</span>
+                            </div>
+                            <div class="item-price">450-800 грн</div>
+                        </div>
+                        <div class="price-item">
+                            <div class="item-description">
+                                <span class="item-size">БУКЕТ ВАЗОН</span>
+                                <span class="item-details">(приблизно 5-11 бутонів)</span>
+                            </div>
+                            <div class="item-price">250-300 грн</div>
+                        </div>
+                        <div class="price-item">
+                            <div class="item-description">
+                                <span class="item-size">СТАКАНЧИК</span>
+                                <span class="item-details"></span>
+                            </div>
+                            <div class="item-price">150 грн</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Info -->
+            <div class="price-note fade-in">
+                <div class="note-icon">💡</div>
+                <div class="note-content">
+                    <h4>Зверніть увагу</h4>
+                    <p>Ціни можуть варіюватися в залежності від складності композиції, кольорової гами та додаткових елементів декору. Для точного розрахунку вартості зв'яжіться з нами!</p>
+                </div>
+            </div>
+
+            <!-- Order Button -->
+            <div class="price-cta fade-in">
+                <a href="tel:+380987038545" class="price-order-btn">
+                    <span class="btn-icon">📞</span>
+                    <span>Замовити за цими цінами</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title fade-in">Зв'яжіться з нами</h2>
+            <p class="section-subtitle fade-in">Оберіть зручний для вас спосіб зв'язку</p>
+            
+            <div class="contact-content">
+                <div class="contact-info fade-in">
+                    <h3>Контактна інформація</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <span>+38 (098) 703-85-45</span>
+                    </div>
+                    <!-- <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <span>info@soapflowers.ua</span>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <span>смт Іванків, Вишгородський район</span>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <span>Пн-Пт: 9:00-18:00, Сб-Нд: 10:00-16:00</span>
+                    </div> -->
+                </div>
+                
+                <div class="social-contacts fade-in">
+                    <h3>Наші соціальні мережі</h3>
+                    
+                    <!-- Call Button -->
+                    <div class="call-button-container">
+                        <a href="tel:+380987038545" class="call-button">
+                            <div class="call-icon">📞</div>
+                            <span>Зателефонувати зараз</span>
+                        </a>
+                    </div>
+                    
+                    <!-- Social Links -->
+                    <div class="social-links-grid">
+                        <a href="https://www.instagram.com/happy_flowers/" target="_blank" class="social-contact-link viber">
+                            <div class="social-icon">
+                             <img src="./images/inst.png" width="60px" alt="">
+                            </div>
+                            <div class="social-info">
+                                <h4>Instagram</h4>
+                                <p>+38 (098) 703-85-45</p>
+                            </div>
+                        </a>
+
+                        <a href="viber://chat?number=%2B380987038545" class="social-contact-link viber">
+                            <div class="social-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2C6.486 2 2 6.486 2 12c0 1.659.363 3.234 1.016 4.651L2 22l5.349-1.016C8.766 21.637 10.341 22 12 22c5.514 0 10-4.486 10-10S17.514 2 12 2z"/>
+                                </svg>
+                            </div>
+                            <div class="social-info">
+                                <h4>Viber</h4>
+                                <p>+38 (098) 703-85-45</p>
+                            </div>
+                        </a>
+                        
+                        <a href="https://t.me/Kvitka777a" target="_blank" class="social-contact-link telegram">
+                            <div class="social-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-.38.24-1.07.7-.96.66-1.36.9-1.75.88-.39-.02-.85-.22-1.27-.4-.51-.22-.92-.34-.88-.72.02-.2.27-.4.74-.61l3.05-1.35c1.46-.64 1.76-.75 1.96-.75.04 0 .13.01.18.09.04.06.05.14.04.22z"/>
+                                </svg>
+                            </div>
+                            <div class="social-info">
+                                <h4>Telegram</h4>
+                                <p>@Kvitka777a</p>
+                            </div>
+                        </a>
+                        
+                        <a href="https://www.facebook.com/profile.php?id=100044462644762" target="_blank" class="social-contact-link facebook">
+                            <div class="social-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                </svg>
+                            </div>
+                            <div class="social-info">
+                                <h4>Facebook</h4>
+                                <p>Алёнка Вождаенко</p>
+                            </div>
+                        </a>
+                        
+                        <a href="https://www.tiktok.com/@happy_flowers777?_t=ZM-8zJGPwY8WvA&_r=1" target="_blank" class="social-contact-link tiktok">
+                            <div class="social-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+                                </svg>
+                            </div>
+                            <div class="social-info">
+                                <h4>TikTok</h4>
+                                <p>happy_flowers777</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>МильніКвіти</h3>
+                    <p>Створюємо красу, що залишається з вами назавжди. Наші Мильні квіти - це поєднання естетики та користі.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Швидкі посилання</h3>
+                    <a href="#home">Головна</a>
+                    <a href="#gallery">Каталог</a>
+                    <a href="#videos">Відео</a>
+                    <a href="#about">Про нас</a>
+                    <a href="#reviews">Відгуки</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Контакти</h3>
+                    <p>+38 (050) 123-45-67</p>
+                    <!-- <p>info@soapflowers.ua</p>
+                    <p>м. Одеса, вул. Дерибасівська, 1</p> -->
+                </div>
+                <!-- <div class="footer-section">
+                    <h3>Соціальні мережі</h3>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/happy_flowers/" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">i</a>
+                        <a href="#" class="social-link">t</a>
+                        <a href="#" class="social-link">v</a>
+                    </div>
+                </div> -->
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 МильніКвіти. Всі права захищені.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
